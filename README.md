@@ -1,4 +1,4 @@
-# RuhEsh — homepage design draft
+# ruhesh — homepage design draft
 
 Design draft of the homepage for [ruhesh.kg](https://ruhesh.kg), a Kyrgyz literary portal.
 
