@@ -29,7 +29,7 @@ Already in place: analytics and SEO fields in the admin panel.
 
 **Opportunity:** turn passive readers into a registered, engaged audience and a pipeline of new authors. There is no comparable platform in Kyrgyz. Today, Kyrgyz writers publish in social media groups, with no editorial selection and no lasting home for their work.
 
-**Long-term vision:** a Patreon-style platform for Kyrgyz writers, where readers directly support the authors they follow. The MVP lays the groundwork for it: registration, author profiles and the first paid-subscription tests.
+**Long-term vision:** a Patreon-style platform for Kyrgyz writers. Readers donate to and subscribe to the authors they follow, and the money goes to the authors; ruhesh keeps a small platform commission. The MVP lays the groundwork: registration, author profiles and the first paid-subscription tests.
 
 ## Research
 
@@ -70,6 +70,7 @@ Already in place: analytics and SEO fields in the admin panel.
 | Active authors | Authors with ≥1 published post per month | 20 | 50 |
 | Engagement rate | (likes + comments + saves) / article views by logged-in users | set a baseline in month 1 | +20% vs baseline |
 | Paid subscriptions | Paid subscribers / registered users | test running, 1% | 2% |
+| Author support (later) | Readers who donate to or subscribe to an author / registered users | — | first test with 1–3 authors |
 
 **Guardrail:** organic search sessions after the migration stay at no less than 95% of the pre-launch baseline.
 
