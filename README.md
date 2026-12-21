@@ -78,7 +78,7 @@ The targets are starting hypotheses. They will be recalibrated once the first 4�
 
 ## Team
 
-**Sezim Baialy — Product Lead** (product and growth)
+**Sezim Baialy — Product and Growth** 
 Competitor research and benchmarks, product scope and MVP definition, UX and homepage structure, the community model, monetization design and testing, success metrics and analytics setup, logo refresh, legal documents for registration.
 
 **Evr Olzhobai — Backend Engineer**
