@@ -1,6 +1,6 @@
 # ruhesh — redesign MVP draft
 
-Homepage design draft for [ruhesh.kg](https://ruhesh.kg), a Kyrgyz-language literary portal with ~300K monthly readers.
+Homepage design draft for [ruhesh.kg](https://ruhesh.kg), the only dedicated Kyrgyz-language literary portal, with ~300K monthly readers.
 
 **Live draft:** [English](https://ohsezim.github.io/media-website-draft/) · [Kyrgyz](https://ohsezim.github.io/media-website-draft/ky.html)
 
@@ -10,7 +10,7 @@ Homepage design draft for [ruhesh.kg](https://ruhesh.kg), a Kyrgyz-language lite
 
 ## Context
 
-ruhesh is a Kyrgyz-language literary portal. Its editor-in-chief is the Kyrgyz writer Olzhobai Shakir. ~300K people a month come to read classic and modern Kyrgyz literature, essays and columns. The ruhesh family also includes two other products: **KuimaKulak**, an audiobook app, and **Kitep Oku**, an e-reading website.
+ruhesh is the only dedicated Kyrgyz-language literary portal, and therefore the largest. It was founded by Olzhobai Shakir, a Kyrgyz writer and public figure, who is still its editor-in-chief. ~300K people a month come to read classic and modern Kyrgyz literature, essays and columns. Almost all of this traffic is organic, built on the author's name and reputation, not on paid acquisition. The ruhesh family also includes two other products: **KuimaKulak**, an audiobook app, and **Kitep Oku**, an e-reading website.
 
 ## Problem
 
@@ -25,7 +25,11 @@ The current site works as a read-only archive:
 
 Already in place: analytics and SEO fields in the admin panel.
 
+**Mission:** preserve and scale Olzhobai Shakir's legacy by turning a one-author archive into a living home for Kyrgyz literature.
+
 **Opportunity:** turn passive readers into a registered, engaged audience and a pipeline of new authors. There is no comparable platform in Kyrgyz. Today, Kyrgyz writers publish in social media groups, with no editorial selection and no lasting home for their work.
+
+**Long-term vision:** a Patreon-style platform for Kyrgyz writers, where readers directly support the authors they follow. The MVP lays the groundwork for it: registration, author profiles and the first paid-subscription tests.
 
 ## Research
 
@@ -53,7 +57,7 @@ Already in place: analytics and SEO fields in the admin panel.
 4. **"Our projects" block.** KuimaKulak and Kitep Oku are cross-promoted to the 300K existing readers, with links tagged so each click can be counted.
 5. **Consent first.** Registration, privacy and cookie consent follow Kyrgyzstan's Digital Code (2025): data-processing consent is separate from the terms of use, and GA4 and Microsoft Clarity load only after the user agrees.
 6. **Soft logo refresh, not a rebrand.** The original meaning is kept: *ruhesh* means spiritual enrichment, and the ant stands for labour. The mark is simplified to work at small sizes, in an emerald palette. Profile icons use a stamp style, and authors get a filled green stamp, so authorship shows wherever their avatar appears.
-7. **Technical SEO built into the stack.** With 300K monthly readers, the migration must not lose search traffic. That is why we chose static generation, admin SEO fields and 301 redirects from the old URLs.
+7. **Technical SEO built into the stack.** With 300K monthly readers, almost all of them from search, the migration must not lose search traffic. That is why we chose static generation, admin SEO fields and 301 redirects from the old URLs.
 
 ## Success metrics
 
